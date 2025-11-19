@@ -41,11 +41,6 @@ newemail@example.com
 ### Удаление контакта
 DELETE http://localhost:8080/contacts/1
 
-### Загрузка контактов из CSV файла
-POST http://localhost:8080/contacts/upload-csv
-Content-Type: multipart/form-data
-
-Выберите файл CSV с контактами (формат: Имя Фамилия,Телефон,Email)
 
 ## Важные моменты:
 
